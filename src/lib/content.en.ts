@@ -105,6 +105,13 @@ export const en: SiteContent = {
       hrefLabel: "Documentation",
     },
     {
+      name: "GPU energy probes",
+      blurb:
+        "Two studies on my own RTX 3080 Ti, with the scripts and raw data public. How often NVML's power and energy readings change, why its energy counter has to be read slowly, and whether CUPTI kernel timestamps can split board power between kernels; then the energy of sd-turbo image generation, stage by stage, where at one step the VAE decoder takes 62% of the energy above idle.",
+      href: "/blog/nvml-energy-probes",
+      hrefLabel: "Write-up",
+    },
+    {
       name: "Homelab",
       blurb:
         "The five-node Proxmox cluster I have run since 2020 for about 60 regular users: around 20 services behind one Traefik, Gitea CI, Coolify and a Kubernetes VM today, GitLab CI/CD, Ceph and Ansible over the years, and a deploy pipeline that rolls back on a failed health check.",

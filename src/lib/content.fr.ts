@@ -108,6 +108,13 @@ export const fr: SiteContent = {
       hrefLabel: "Documentation",
     },
     {
+      name: "Sondes d'énergie GPU",
+      blurb:
+        "Deux études sur ma propre RTX 3080 Ti, scripts et données brutes publics. À quelle fréquence changent les lectures de puissance et d'énergie de NVML, pourquoi son compteur d'énergie doit être lu lentement, et si les horodatages de noyaux de CUPTI permettent de répartir la puissance de la carte entre les noyaux ; puis l'énergie de la génération d'images avec sd-turbo, étage par étage, où en une étape le décodeur VAE prend 62 % de l'énergie au-dessus du repos.",
+      href: "/fr/blog/nvml-energy-probes",
+      hrefLabel: "Le billet",
+    },
+    {
       name: "Homelab",
       blurb:
         "Le cluster Proxmox de cinq nœuds que j'exploite depuis 2020 pour une soixantaine d'utilisateurs réguliers : une vingtaine de services derrière un seul Traefik, la CI Gitea, Coolify et une VM Kubernetes aujourd'hui, GitLab CI/CD, Ceph et Ansible au fil des ans, et un pipeline de déploiement qui revient à la version précédente si la vérification échoue.",
