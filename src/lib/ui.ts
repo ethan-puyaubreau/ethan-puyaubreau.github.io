@@ -93,11 +93,11 @@ const STRINGS: Record<Locale, UIStrings> = {
   en: {
     skipToContent: "Skip to content",
     metaDescription:
-      "Research software engineer in high-performance computing. Open-source GPU energy tooling for Kokkos at Oak Ridge; performance tooling for nuclear simulation at EDF; a five-node cluster I run with CI/CD.",
-    contactMailSubject: "Research software engineer role: getting in touch (available Jan 2027)",
+      "Software engineer specialized in high-performance computing and open source contributor. GPU energy tooling for Kokkos at Oak Ridge; performance tooling for nuclear simulation at EDF; a five-node cluster I run with CI/CD.",
+    contactMailSubject: "Getting in touch from your website",
     hero: {
-      title: "I build research software that measures what scientific computing costs.",
-      availability: "Paris-Saclay · engineering degree 2026 · available from January 2027",
+      title: "I write software for high-performance computing and contribute to open source.",
+      availability: "Paris-Saclay · engineering degree 2026",
       ledeBeforeLink: "Energy-measurement tooling for ",
       ledeLinkLabel: "Kokkos",
       ledeAfterLink:
@@ -150,8 +150,8 @@ const STRINGS: Record<Locale, UIStrings> = {
       updated: "updated",
       tagsLabel: "Tags:",
       authorTagline:
-        "Research software engineer in HPC; research intern (Graduate Research at ORNL, GRO) at Oak Ridge National Laboratory, summer 2025.",
-      authorAvailable: "Open to research software engineer roles from January 2027.",
+        "Software engineer in HPC; research intern (Graduate Research at ORNL, GRO) at Oak Ridge National Laboratory, summer 2025.",
+      authorAvailable: "Open to research software engineering roles.",
       contactCta: "Get in touch",
       talkHead: "Questions, corrections, or work:",
     },
@@ -160,13 +160,12 @@ const STRINGS: Record<Locale, UIStrings> = {
   fr: {
     skipToContent: "Aller au contenu",
     metaDescription:
-      "Ingénieur logiciel pour la recherche en calcul haute performance. Outils open source de mesure d'énergie GPU pour Kokkos à Oak Ridge ; outillage de performance pour la simulation nucléaire chez EDF ; un cluster de cinq nœuds que j'exploite avec CI/CD.",
-    contactMailSubject:
-      "Poste d'ingénieur logiciel pour la recherche : prise de contact (dispo janv. 2027)",
+      "Ingénieur logiciel spécialisé en calcul haute performance et contributeur open source. Outils de mesure d'énergie GPU pour Kokkos à Oak Ridge ; outillage de performance pour la simulation nucléaire chez EDF ; un cluster de cinq nœuds que j'exploite avec CI/CD.",
+    contactMailSubject: "Prise de contact depuis votre site",
     hero: {
       title:
-        "Je développe des logiciels de recherche qui mesurent ce que coûte le calcul scientifique.",
-      availability: "Paris-Saclay · diplômé en 2026 · disponible dès janvier 2027",
+        "Je développe des logiciels pour le calcul haute performance et je contribue à l'open source.",
+      availability: "Paris-Saclay · diplômé en 2026",
       ledeBeforeLink: "Des outils de mesure d'énergie pour ",
       ledeLinkLabel: "Kokkos",
       ledeAfterLink:
@@ -220,8 +219,8 @@ const STRINGS: Record<Locale, UIStrings> = {
       updated: "mis à jour le",
       tagsLabel: "Étiquettes :",
       authorTagline:
-        "Ingénieur logiciel pour la recherche en HPC ; stagiaire de recherche (Graduate Research at ORNL, GRO) à l'Oak Ridge National Laboratory, été 2025.",
-      authorAvailable: "Ouvert aux postes d'ingénieur logiciel pour la recherche dès janvier 2027.",
+        "Ingénieur logiciel en HPC ; stagiaire de recherche (Graduate Research at ORNL, GRO) à l'Oak Ridge National Laboratory, été 2025.",
+      authorAvailable: "Ouvert aux postes d'ingénieur logiciel pour la recherche.",
       contactCta: "Me contacter",
       talkHead: "Questions, corrections ou propositions :",
     },

@@ -98,6 +98,13 @@ export const en: SiteContent = {
 
   moreWork: [
     {
+      name: "Open source contributions",
+      blurb:
+        "Five pull requests merged in projects I do not own: three in Kokkos Tools, a CUDA preset fix in LAMMPS, and an n-body benchmark of the AoS, SoA and AoSoA particle layouts in data-oriented-solver.",
+      href: "https://github.com/search?q=is%3Apr+author%3Aethan-puyaubreau+is%3Amerged+-user%3Aethan-puyaubreau&type=pullrequests",
+      hrefLabel: "Merged pull requests",
+    },
+    {
       name: "heapline",
       blurb:
         "Heap usage of a Linux program, through LD_PRELOAD and without recompiling it: one record per MPI rank and a job report to size a Slurm memory request. Debian and RPM packages for x86_64 and aarch64, documentation, and a case study on miniAMR, LULESH and CloverLeaf built with Spack; heapline-gate fails a CI build when the peak goes over a budget. Written from scratch after my apprenticeship, from the ideas behind the profiler I wrote at EDF, with none of its code.",
@@ -141,7 +148,7 @@ export const en: SiteContent = {
   ],
 
   about: [
-    "I write research software for high-performance computing: tools that make scientific codes measurable, and the engineering around them (tests, packaging, CI/CD, releases, documentation) that lets other people rely on them. I graduated from Polytech Paris-Saclay in September 2026 with an engineering degree, equivalent to an M.Eng., and I am looking for a research software engineer role from January 2027, at a national lab, a university, or a research institute, in the US or in France.",
+    "I am a software engineer specialized in high-performance computing. I write tools that make scientific codes measurable, and the engineering around them (tests, packaging, CI/CD, releases, documentation) that lets other people rely on them. I graduated from Polytech Paris-Saclay in September 2026 with an engineering degree, equivalent to an M.Eng. Outside of work I contribute to open source projects and run a homelab.",
     "Languages: C++17 daily, Python (NumPy, pandas) for analysis and bindings, Rust, CUDA. Build, test and delivery: CMake, GitLab CI/CD, GitHub Actions, Jenkins, Debian packaging, Sphinx. Batch jobs with Slurm, on Frontier and at EDF. English: professional working language (TOEIC 970/990); French native.",
   ],
 
@@ -156,11 +163,11 @@ export const en: SiteContent = {
   ],
 
   availability: {
-    headline: "Open to research software engineer roles from January 2027",
+    headline: "Questions, open source, or work",
     detail:
-      "HPC and scientific computing, at a national lab, a university, or a research institute, in the US or in France. For US roles I need visa sponsorship (J-1 or H-1B).",
+      "Write to me about HPC, GPU energy measurement, infrastructure, or one of my projects. I am also open to research software engineering roles.",
     cta: "The fastest way to reach me",
     contactLabel: "Get in touch",
-    mailSubject: "Research software engineer role: getting in touch (available Jan 2027)",
+    mailSubject: "Getting in touch from your website",
   },
 };
