@@ -235,7 +235,7 @@ const CONTENT: Record<Locale, ClusterContent> = {
     },
     talk: {
       head: "Questions about the cluster or my work",
-      body: "I am open to research software engineer roles from January 2027.",
+      body: "I am open to research software engineering roles.",
       cta: "Get in touch",
     },
     stackHead: {
@@ -353,7 +353,7 @@ const CONTENT: Record<Locale, ClusterContent> = {
     },
     talk: {
       head: "Des questions sur le cluster ou mon travail",
-      body: "Je suis ouvert aux postes d'ingénieur logiciel pour la recherche à partir de janvier 2027.",
+      body: "Je suis ouvert aux postes d'ingénieur logiciel pour la recherche.",
       cta: "Me contacter",
     },
     stackHead: {

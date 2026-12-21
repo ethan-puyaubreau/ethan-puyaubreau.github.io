@@ -101,6 +101,13 @@ export const fr: SiteContent = {
 
   moreWork: [
     {
+      name: "Contributions open source",
+      blurb:
+        "Cinq pull requests fusionnées dans des projets qui ne sont pas les miens : trois dans Kokkos Tools, un correctif du preset CUDA de LAMMPS, et un benchmark n-body des dispositions de particules AoS, SoA et AoSoA dans data-oriented-solver.",
+      href: "https://github.com/search?q=is%3Apr+author%3Aethan-puyaubreau+is%3Amerged+-user%3Aethan-puyaubreau&type=pullrequests",
+      hrefLabel: "Pull requests fusionnées",
+    },
+    {
       name: "heapline",
       blurb:
         "La consommation de tas d'un programme Linux, via LD_PRELOAD et sans le recompiler : un relevé par rang MPI et un rapport de job pour dimensionner la mémoire demandée à Slurm. Paquets Debian et RPM pour x86_64 et aarch64, documentation, et une étude de cas sur miniAMR, LULESH et CloverLeaf compilés avec Spack ; heapline-gate fait échouer un build de CI quand le pic dépasse un budget. Écrit de zéro après mon alternance, à partir des idées du profileur que j'avais écrit chez EDF, sans rien reprendre de son code.",
@@ -144,7 +151,7 @@ export const fr: SiteContent = {
   ],
 
   about: [
-    "Je développe des logiciels de recherche pour le calcul haute performance : des outils qui rendent les codes scientifiques mesurables, et l'ingénierie autour (tests, packaging, CI/CD, versions publiées, documentation) qui permet à d'autres de s'y fier. Je suis diplômé de Polytech Paris-Saclay depuis septembre 2026 (diplôme d'ingénieur) et je cherche un poste d'ingénieur logiciel pour la recherche à partir de janvier 2027, dans un laboratoire national, une université ou un institut de recherche, en France comme à l'international.",
+    "Je suis ingénieur logiciel, spécialisé en calcul haute performance. Je développe des outils qui rendent les codes scientifiques mesurables, et l'ingénierie autour (tests, packaging, CI/CD, versions publiées, documentation) qui permet à d'autres de s'y fier. Je suis diplômé de Polytech Paris-Saclay depuis septembre 2026 (diplôme d'ingénieur). En dehors du travail, je contribue à des projets open source et j'exploite un homelab.",
     "Langages : C++17 au quotidien, Python (NumPy, pandas) pour l'analyse et les bindings, Rust, CUDA. Build, tests et livraison : CMake, GitLab CI/CD, GitHub Actions, Jenkins, paquets Debian, Sphinx. Calcul par lots avec Slurm, sur Frontier et chez EDF. Anglais : langue de travail professionnelle (TOEIC 970/990) ; français langue maternelle.",
   ],
 
@@ -159,12 +166,11 @@ export const fr: SiteContent = {
   ],
 
   availability: {
-    headline: "Ouvert aux postes d'ingénieur logiciel pour la recherche à partir de janvier 2027",
+    headline: "Questions, open source ou travail",
     detail:
-      "Calcul haute performance et calcul scientifique, dans un laboratoire national, une université ou un institut de recherche, en France comme à l'international.",
+      "Écrivez-moi au sujet du HPC, de la mesure d'énergie GPU, de l'infrastructure ou d'un de mes projets. Je suis aussi ouvert aux postes d'ingénieur logiciel pour la recherche.",
     cta: "Le plus rapide pour me joindre",
     contactLabel: "Me contacter",
-    mailSubject:
-      "Poste d'ingénieur logiciel pour la recherche : prise de contact (dispo janv. 2027)",
+    mailSubject: "Prise de contact depuis votre site",
   },
 };

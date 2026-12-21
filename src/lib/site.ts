@@ -23,12 +23,12 @@ export interface SiteCopy {
 
 const SITE_COPY: Record<Locale, SiteCopy> = {
   en: {
-    role: "Research software engineer, HPC",
-    positioning: "Research software that makes scientific computing measurable.",
+    role: "Software engineer, HPC",
+    positioning: "High-performance computing, open source tools, and a homelab.",
   },
   fr: {
-    role: "Ingénieur logiciel pour la recherche (RSE), HPC",
-    positioning: "Du logiciel de recherche qui rend le calcul scientifique mesurable.",
+    role: "Ingénieur logiciel, HPC",
+    positioning: "Calcul haute performance, outils open source et homelab.",
   },
 };
 
